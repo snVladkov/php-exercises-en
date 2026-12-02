@@ -1,5 +1,25 @@
 <?php
     // login page
+
+    // array with users login data 
+    $users = [
+        [
+            'email' => 'john@gmail.com',
+            'password' => '123456',
+            'name' => 'John Jones',
+        ],
+        [
+            'email' => 'ana@gmail.com',
+            'password' => 'qwerty',
+            'name' => 'Ana Smith',
+        ],
+        [
+            'email' => 'ivan@gmail.com',
+            'password' => 'asd123',
+            'name' => 'Ivan Ivanov',
+        ],
+    ];
+
 ?>
 
 <div class="row">
@@ -21,22 +41,3 @@
         </div>
     </div>
 </div>
-
-<!-- array with login user data  -->
-$users = [
-    [
-        'email' => 'john@gmail.com',
-        'password' => '123456',
-        'name' => 'John Jones',
-    ],
-    [
-        'email' => 'ana@gmail.com',
-        'password' => 'qwerty',
-        'name' => 'Ana Smith',
-    ],
-    [
-        'email' => 'ivan@gmail.com',
-        'password' => 'asd123',
-        'name' => 'Ivan Ivanov',
-    ],
-];
